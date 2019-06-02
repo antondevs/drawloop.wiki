@@ -1,2 +1,2 @@
-_drawRect(x, y, width, height)_
-Draw rectangle
+Draw rectangle  
+`drawRect(x, y, width, height)`  
