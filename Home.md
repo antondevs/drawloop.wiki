@@ -1,3 +1,3 @@
 Draw Loop
 
-[[Colors]]
+Welcome to DrawLoop library
